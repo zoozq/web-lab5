@@ -8,4 +8,5 @@
 Одностраничный макет спортивного клуба, сверстанный с применением семантических тегов HTML5 (`<header>`, `<nav>`, `<main>`, `<section>`, `<article>`, `<aside>`, `<table>`, `<time>`, `<address>`, `<footer>`) и внешней таблицы стилей `css/style.css`.
 
 ## Ссылки
-- **Репозиторий на GitHub:** https://github.com/zoozq/web-lab/tree/main/lab-4
+- **Репозиторий на GitHub:** https://github.com/zoozq/web-lab5
+- Ссылка на опубликованную страницу:  https://zoozq.github.io/web-lab5/
