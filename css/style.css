@@ -420,9 +420,24 @@ img {
 
 .footer-grid {
   display: grid;
-  grid-template-columns: 2fr 1fr 1fr;
+  grid-template-columns: 2fr 1fr 1fr 1.2fr;
   gap: 24px;
   padding-bottom: 24px;
+}
+
+.footer-nav a {
+  color: #93c5fd;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.footer-nav a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+html {
+  scroll-behavior: smooth;
 }
 
 .site-footer h3,
