@@ -8,12 +8,12 @@
 </head>
 <body>
 
-  <!-- Шапка клуба -->
+  <!-- 1. Шапка клуба (header) -->
   <header class="site-header">
     <div class="container header-inner">
       <div class="logo-box">
         <div class="logo-icon" aria-hidden="true">
-          <svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round">
+          <svg viewBox="0 0 24 24" width="28" height="28" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
             <path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/>
           </svg>
         </div>
@@ -28,17 +28,26 @@
       <form class="search-form" action="#" method="get">
         <label for="site-search" class="visually-hidden">Поиск по сайту</label>
         <input type="text" id="site-search" name="q" placeholder="Поиск по сайту...">
-        <button type="submit">Найти</button>
+        <button type="submit" aria-label="Найти">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/>
+          </svg>
+        </button>
       </form>
 
       <div class="top-actions">
-        <a href="#contacts" class="link-login">Войти</a>
-        <a href="#prices" class="btn">Записаться</a>
+        <a href="#contacts" class="link-login">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="4"/><path d="M4 20a8 8 0 0 1 16 0"/>
+          </svg>
+          Войти
+        </a>
+        <a href="#prices" class="btn btn-primary">Записаться</a>
       </div>
     </div>
   </header>
 
-  <!-- Навигационное меню -->
+  <!-- 2. Навигационное меню (nav) -->
   <nav class="main-nav">
     <div class="container">
       <ul class="nav-list">
@@ -47,97 +56,162 @@
         <li><a href="#schedule">Расписание</a></li>
         <li><a href="#trainers">Тренеры</a></li>
         <li><a href="#prices">Абонементы</a></li>
-        <li><a href="#reviews">Отзывы</a></li>
+        <li><a href="#reviews">Новости</a></li>
         <li><a href="#contacts">Контакты</a></li>
       </ul>
     </div>
   </nav>
 
-  <!-- Основное содержимое страницы -->
+  <!-- 3. Основное содержимое (main) -->
   <main class="container page-layout">
-    <div class="main-column">
 
-      <!-- Главный баннер с фоновым фото -->
+    <!-- ВЕРХНИЙ РЯД: Hero + Боковая панель (aside) -->
+    <div class="top-grid">
       <section id="about" class="hero-block">
-        <div class="hero-text">
+        <div class="hero-content">
           <h2>Двигайся к лучшей форме</h2>
-          <p>Современный спортивный клуб для тех, кто выбирает здоровье, энергию и активную жизнь. Просторные залы, бассейн 25 метров и опытные наставники.</p>
-          <a href="#prices" class="btn btn-light">Записаться на тренировку →</a>
+          <p>Современный спортивный клуб для тех, кто выбирает здоровье, энергию и активную жизнь.</p>
+          <a href="#prices" class="btn btn-primary hero-btn">Записаться на тренировку →</a>
         </div>
-        <ul class="badges">
+        <div class="hero-quote">
+          <span>СЕГОДНЯ</span>
+          <span>ЛУЧШЕ,</span>
+          <span>ЧЕМ ВЧЕРА</span>
+        </div>
+        <ul class="hero-badges">
           <li>
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg>
-            Современное оборудование
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/></svg>
+            <span>Современное оборудование</span>
           </li>
           <li>
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="7" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/></svg>
-            Профессиональные тренеры
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/></svg>
+            <span>Профессиональные тренеры</span>
           </li>
           <li>
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            Удобное расписание
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
+            <span>Удобное расписание</span>
           </li>
           <li>
-            <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 0 0-7.8 7.8l1 1L12 21.2l7.8-7.8 1-1a5.5 5.5 0 0 0 0-7.8z"/></svg>
-            Дружная атмосфера
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            <span>Дружное сообщество</span>
           </li>
         </ul>
       </section>
 
-      <!-- Популярные направления -->
-      <section id="directions" class="content-section">
-        <h2 class="section-title">Популярные направления</h2>
-        <div class="cards-grid">
-          <article class="card">
-            <img src="images/gym.jpg" alt="Тренажерный зал клуба">
-            <div class="card-body">
-              <h3>Тренажерный зал</h3>
-              <p>Современные тренажеры и зоны свободных весов для любого уровня подготовки.</p>
-              <a href="#schedule" class="card-link">Узнать больше →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <img src="images/group.jpg" alt="Групповые фитнес-тренировки">
-            <div class="card-body">
-              <h3>Групповые тренировки</h3>
-              <p>Энергичные занятия в команде под руководством профессиональных инструкторов.</p>
-              <a href="#schedule" class="card-link">Узнать больше →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <img src="images/yoga.jpg" alt="Занятие йогой">
-            <div class="card-body">
-              <h3>Йога</h3>
-              <p>Гармония тела и внутренний баланс, развитие гибкости и здоровой спины.</p>
-              <a href="#schedule" class="card-link">Узнать больше →</a>
-            </div>
-          </article>
-
-          <article class="card">
-            <img src="images/pool.jpg" alt="Бассейн спортивного клуба">
-            <div class="card-body">
-              <h3>Плавание</h3>
-              <p>Бассейн 25 метров с очисткой воды для взрослых и детских групп.</p>
-              <a href="#schedule" class="card-link">Узнать больше →</a>
-            </div>
-          </article>
+      <!-- Боковая панель (aside): Ближайшие занятия + Акция -->
+      <aside class="sidebar">
+        <div class="aside-card">
+          <div class="section-head">
+            <h3>Ближайшие занятия</h3>
+            <a href="#schedule" class="section-link">Все занятия →</a>
+          </div>
+          <ul class="upcoming-list">
+            <li>
+              <time datetime="09:00">09:00</time>
+              <div>
+                <strong>Йога для начинающих</strong>
+                <span>Анастасия К.</span>
+              </div>
+            </li>
+            <li>
+              <time datetime="11:00">11:00</time>
+              <div>
+                <strong>Функциональный тренинг</strong>
+                <span>Иван П.</span>
+              </div>
+            </li>
+            <li>
+              <time datetime="13:00">13:00</time>
+              <div>
+                <strong>Пилатес</strong>
+                <span>Мария С.</span>
+              </div>
+            </li>
+            <li>
+              <time datetime="18:00">18:00</time>
+              <div>
+                <strong>Тренажерный зал</strong>
+                <span>(свободное посещение)</span>
+              </div>
+            </li>
+            <li>
+              <time datetime="19:00">19:00</time>
+              <div>
+                <strong>Стретчинг</strong>
+                <span>Елена Р.</span>
+              </div>
+            </li>
+          </ul>
         </div>
-      </section>
 
-      <!-- Расписание занятий -->
+        <div class="promo-card">
+          <div class="promo-text">
+            <p class="promo-title">ПЕРВАЯ<br>ТРЕНИРОВКА<br><span>БЕСПЛАТНО!</span></p>
+            <p class="promo-desc">Познакомьтесь с клубом и выберите свое направление.</p>
+            <a href="#prices" class="btn btn-primary btn-sm">Подробнее →</a>
+          </div>
+        </div>
+      </aside>
+    </div>
+
+    <!-- СЕКЦИЯ: Популярные направления (на всю ширину) -->
+    <section id="directions" class="content-section">
+      <div class="section-head">
+        <h2 class="section-title">Популярные направления</h2>
+        <a href="#directions" class="section-link">Все направления →</a>
+      </div>
+      <div class="directions-grid">
+        <article class="dir-card">
+          <img src="images/gym.jpg" alt="Тренажерный зал FIT LIFE">
+          <div class="dir-body">
+            <h3>Тренажерный зал</h3>
+            <p>Современные тренажеры и зоны свободных весов</p>
+            <a href="#schedule" class="btn-outline">Узнать больше →</a>
+          </div>
+        </article>
+        <article class="dir-card">
+          <img src="images/group.jpg" alt="Групповые тренировки">
+          <div class="dir-body">
+            <h3>Групповые тренировки</h3>
+            <p>Энергичные занятия для любого уровня</p>
+            <a href="#schedule" class="btn-outline">Узнать больше →</a>
+          </div>
+        </article>
+        <article class="dir-card">
+          <img src="images/yoga.jpg" alt="Занятия йогой">
+          <div class="dir-body">
+            <h3>Йога</h3>
+            <p>Гармония тела и внутренний баланс</p>
+            <a href="#schedule" class="btn-outline">Узнать больше →</a>
+          </div>
+        </article>
+        <article class="dir-card">
+          <img src="images/pool.jpg" alt="Бассейн 25 метров">
+          <div class="dir-body">
+            <h3>Плавание</h3>
+            <p>Бассейн 25 метров для взрослых и детей</p>
+            <a href="#schedule" class="btn-outline">Узнать больше →</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- СРЕДНИЙ РЯД: Расписание занятий (слева) + Наши тренеры (справа) -->
+    <div class="two-col-grid">
       <section id="schedule" class="content-section">
-        <h2 class="section-title">Расписание занятий</h2>
+        <div class="section-head">
+          <h2 class="section-title">Расписание занятий</h2>
+          <a href="#schedule" class="section-link">Все расписание →</a>
+        </div>
         <div class="table-wrap">
           <table class="schedule-table">
             <thead>
               <tr>
-                <th>Время</th>
-                <th>Направление</th>
-                <th>Тренер</th>
-                <th>Зал</th>
-                <th>Уровень</th>
+                <th scope="col">Время</th>
+                <th scope="col">Направление</th>
+                <th scope="col">Тренер</th>
+                <th scope="col">Зал</th>
+                <th scope="col">Уровень</th>
               </tr>
             </thead>
             <tbody>
@@ -188,236 +262,196 @@
         </div>
       </section>
 
-      <!-- Наши тренеры -->
       <section id="trainers" class="content-section">
-        <h2 class="section-title">Наши тренеры</h2>
+        <div class="section-head">
+          <h2 class="section-title">Наши тренеры</h2>
+          <a href="#trainers" class="section-link">Все тренеры →</a>
+        </div>
         <div class="trainers-grid">
-          <article class="card trainer-card">
+          <article class="trainer-card">
             <img src="images/trainer-1.jpg" alt="Тренер Иван Петров">
-            <div class="card-body">
+            <div class="trainer-body">
               <h3>Иван Петров</h3>
-              <p>Силовые тренировки</p>
-              <p class="exp">Стаж 8 лет</p>
-              <a href="#contacts" class="btn full-width">Подробнее</a>
+              <p class="trainer-spec">Силовые тренировки</p>
+              <p class="trainer-exp">Стаж 8 лет</p>
+              <a href="#contacts" class="btn btn-primary btn-block btn-sm">Подробнее</a>
             </div>
           </article>
-
-          <article class="card trainer-card">
+          <article class="trainer-card">
             <img src="images/trainer-2.jpg" alt="Тренер Анастасия Кузнецова">
-            <div class="card-body">
+            <div class="trainer-body">
               <h3>Анастасия Кузнецова</h3>
-              <p>Йога, пилатес</p>
-              <p class="exp">Стаж 6 лет</p>
-              <a href="#contacts" class="btn full-width">Подробнее</a>
+              <p class="trainer-spec">Йога, пилатес</p>
+              <p class="trainer-exp">Стаж 6 лет</p>
+              <a href="#contacts" class="btn btn-primary btn-block btn-sm">Подробнее</a>
             </div>
           </article>
-
-          <article class="card trainer-card">
+          <article class="trainer-card">
             <img src="images/trainer-3.jpg" alt="Тренер Сергей Иванов">
-            <div class="card-body">
+            <div class="trainer-body">
               <h3>Сергей Иванов</h3>
-              <p>Кроссфит, функционал</p>
-              <p class="exp">Стаж 7 лет</p>
-              <a href="#contacts" class="btn full-width">Подробнее</a>
+              <p class="trainer-spec">Кроссфит, функциональный тренинг</p>
+              <p class="trainer-exp">Стаж 7 лет</p>
+              <a href="#contacts" class="btn btn-primary btn-block btn-sm">Подробнее</a>
             </div>
           </article>
         </div>
       </section>
-
-      <!-- Абонементы -->
-      <section id="prices" class="content-section">
-        <h2 class="section-title">Абонементы</h2>
-        <div class="trainers-grid">
-          <article class="card price-card">
-            <div class="card-body">
-              <h3>Базовый</h3>
-              <p class="price">2 500 ₽ <span>/ месяц</span></p>
-              <ul class="benefits">
-                <li>Тренажерный зал</li>
-                <li>Посещение в будни</li>
-                <li>Душевые и раздевалки</li>
-              </ul>
-              <a href="#contacts" class="btn full-width">Выбрать</a>
-            </div>
-          </article>
-
-          <article class="card price-card featured-price">
-            <div class="card-body">
-              <h3>Оптимальный</h3>
-              <p class="price">3 900 ₽ <span>/ месяц</span></p>
-              <ul class="benefits">
-                <li>Тренажерный зал</li>
-                <li>Групповые тренировки</li>
-                <li>Бассейн и доступ в выходные</li>
-              </ul>
-              <a href="#contacts" class="btn full-width">Выбрать</a>
-            </div>
-          </article>
-
-          <article class="card price-card">
-            <div class="card-body">
-              <h3>Премиум</h3>
-              <p class="price">5 900 ₽ <span>/ месяц</span></p>
-              <ul class="benefits">
-                <li>Все направления клуба</li>
-                <li>Персональные тренировки</li>
-                <li>Бассейн и сауна</li>
-              </ul>
-              <a href="#contacts" class="btn full-width">Выбрать</a>
-            </div>
-          </article>
-        </div>
-      </section>
-
-      <!-- Отзывы наших клиентов -->
-      <section id="reviews" class="content-section">
-        <h2 class="section-title">Отзывы наших клиентов</h2>
-        <div class="reviews-grid">
-          <article class="review-card">
-            <div class="review-head">
-              <div class="avatar" aria-hidden="true">ЕС</div>
-              <div>
-                <strong class="review-name">Елена Соколова</strong>
-                <p class="stars" aria-label="Оценка: 5 из 5">★★★★★</p>
-              </div>
-            </div>
-            <p class="review-text">Хожу в клуб уже год: бассейн и групповые тренировки стали частью моей недели. Тренеры внимательные, залы просторные и всегда чистые.</p>
-            <p class="review-date">Декабрь 2026</p>
-          </article>
-
-          <article class="review-card">
-            <div class="review-head">
-              <div class="avatar" aria-hidden="true">ДК</div>
-              <div>
-                <strong class="review-name">Дмитрий Крылов</strong>
-                <p class="stars" aria-label="Оценка: 5 из 5">★★★★★</p>
-              </div>
-            </div>
-            <p class="review-text">Записался на персональные тренировки с Иваном — за три месяца заметный результат. Удобное расписание и всегда свободные тренажеры.</p>
-            <p class="review-date">Декабрь 2026</p>
-          </article>
-
-          <article class="review-card">
-            <div class="review-head">
-              <div class="avatar" aria-hidden="true">АС</div>
-              <div>
-                <strong class="review-name">Анна Смирнова</strong>
-                <p class="stars" aria-label="Оценка: 4 из 5">★★★★★</p>
-              </div>
-            </div>
-            <p class="review-text">Водила ребенка в детский клуб плавания — остались в восторге. Дружная атмосфера, доброжелательные инструкторы и удобный график.</p>
-            <p class="review-date">Ноябрь 2026</p>
-          </article>
-        </div>
-      </section>
-
     </div>
 
-    <!-- Боковая панель -->
-    <aside class="sidebar">
-      <div class="widget">
-        <h3>Ближайшие занятия</h3>
-        <ul class="nearest-list">
-          <li>
-            <time datetime="09:00">09:00</time>
-            <div>
-              <strong>Йога для начинающих</strong>
-              <span>Анастасия К.</span>
-            </div>
-          </li>
-          <li>
-            <time datetime="11:00">11:00</time>
-            <div>
-              <strong>Функциональный тренинг</strong>
-              <span>Иван П.</span>
-            </div>
-          </li>
-          <li>
-            <time datetime="13:00">13:00</time>
-            <div>
-              <strong>Пилатес</strong>
-              <span>Мария С.</span>
-            </div>
-          </li>
-          <li>
-            <time datetime="18:00">18:00</time>
-            <div>
-              <strong>Тренажерный зал</strong>
-              <span>Свободное посещение</span>
-            </div>
-          </li>
-          <li>
-            <time datetime="19:00">19:00</time>
-            <div>
-              <strong>Стретчинг</strong>
-              <span>Елена Р.</span>
-            </div>
-          </li>
-        </ul>
-      </div>
+    <!-- НИЖНИЙ РЯД: Абонементы (слева) + Отзывы и Контакты (справа) -->
+    <div class="two-col-grid">
+      <section id="prices" class="content-section">
+        <div class="section-head">
+          <h2 class="section-title">Абонементы <span class="section-sub">Выберите подходящий тариф</span></h2>
+          <a href="#prices" class="section-link">Все тарифы →</a>
+        </div>
+        <div class="plans-grid">
+          <article class="plan-card">
+            <h3>Базовый</h3>
+            <p class="plan-price"><strong>2 500 ₽</strong> / месяц</p>
+            <ul class="plan-features">
+              <li>Тренажерный зал</li>
+              <li>Посещение в будни</li>
+              <li>Душевые и раздевалки</li>
+            </ul>
+            <a href="#contacts" class="btn btn-primary btn-block btn-sm">Выбрать</a>
+          </article>
 
-      <div class="widget promo-widget">
-        <h3>Первая тренировка бесплатно!</h3>
-        <p>Познакомьтесь с клубом и выберите своё направление вместе с тренером.</p>
-        <a href="#contacts" class="btn btn-light full-width">Записаться →</a>
-      </div>
+          <article class="plan-card plan-popular">
+            <div class="plan-head">
+              <h3>Оптимальный</h3>
+              <span class="badge-popular">Популярный</span>
+            </div>
+            <p class="plan-price"><strong>3 900 ₽</strong> / месяц</p>
+            <ul class="plan-features">
+              <li>Тренажерный зал</li>
+              <li>Групповые тренировки</li>
+              <li>Бассейн</li>
+              <li>Доступ в выходные</li>
+            </ul>
+            <a href="#contacts" class="btn btn-light btn-block btn-sm">Выбрать</a>
+          </article>
 
-      <div class="widget" id="subscribe">
-        <h3>Подпишитесь на новости</h3>
-        <p>Будьте в курсе акций и новых групповых тренировок.</p>
-        <form class="subscribe-form" action="#" method="post">
-          <label for="sub-email" class="visually-hidden">Ваш e-mail</label>
-          <input type="email" id="sub-email" name="email" placeholder="Ваш e-mail" required>
-          <button type="submit" class="btn full-width">Подписаться</button>
-        </form>
+          <article class="plan-card">
+            <h3>Премиум</h3>
+            <p class="plan-price"><strong>5 900 ₽</strong> / месяц</p>
+            <ul class="plan-features">
+              <li>Все направления</li>
+              <li>Персональные тренировки</li>
+              <li>Бассейн и сауна</li>
+              <li>Гостевой визит 1 раз в месяц</li>
+            </ul>
+            <a href="#contacts" class="btn btn-primary btn-block btn-sm">Выбрать</a>
+          </article>
+        </div>
+      </section>
+
+      <div class="right-stack">
+        <section id="reviews" class="content-section">
+          <div class="section-head">
+            <h2 class="section-title">Отзывы наших клиентов</h2>
+            <a href="#reviews" class="section-link">Все отзывы →</a>
+          </div>
+          <article class="review-card">
+            <img src="images/trainer-2.jpg" alt="Елена Смирнова" class="review-avatar">
+            <div class="review-body">
+              <blockquote>
+                «Отличный клуб! Удобное расписание, профессиональные тренеры и дружелюбная атмосфера. Тренируюсь уже полгода и вижу результат!»
+              </blockquote>
+              <p class="review-meta">
+                <strong>Елена Смирнова</strong>
+                <span class="stars" aria-label="Оценка 5 из 5">★★★★★</span>
+                <time datetime="2026-12-12">12 декабря 2026</time>
+              </p>
+            </div>
+          </article>
+        </section>
+
+        <section id="contacts" class="content-section">
+          <h2 class="section-title">Контакты</h2>
+          <div class="contacts-grid">
+            <address class="contacts-list">
+              <p><strong>Адрес:</strong> г. Йошкар-Ола, ул. Спортивная, д. 15</p>
+              <p><strong>Телефон:</strong> <a href="tel:+74951234567">+7 (495) 123-45-67</a></p>
+              <p><strong>E-mail:</strong> <a href="mailto:info@fitlife.ru">info@fitlife.ru</a></p>
+              <p><strong>Режим:</strong> Пн–Пт: 7:00–23:00, Сб–Вс: 8:00–22:00</p>
+            </address>
+            <div class="map-stub" aria-label="Схема расположения клуба">
+              <div class="map-pin" aria-hidden="true"></div>
+            </div>
+          </div>
+        </section>
       </div>
-    </aside>
+    </div>
+
   </main>
 
-  <!-- Подвал сайта -->
-  <footer id="contacts" class="site-footer">
+  <!-- 4. Подвал сайта (footer) -->
+  <footer class="site-footer">
     <div class="container footer-grid">
-      <div>
-        <h3>FIT LIFE</h3>
-        <p>Современный спортивный клуб для всей семьи. Тренажерный зал, бассейн и групповые программы.</p>
+      <div class="footer-brand">
+        <div class="logo-box">
+          <div class="logo-icon logo-icon-sm" aria-hidden="true">
+            <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round">
+              <path d="M6.5 6.5v11M17.5 6.5v11M3 9v6M21 9v6M6.5 12h11"/>
+            </svg>
+          </div>
+          <div>
+            <p class="site-title">FIT LIFE</p>
+            <p class="site-subtitle">Больше, чем фитнес</p>
+          </div>
+        </div>
+        <div class="socials">
+          <a href="#contacts" aria-label="ВКонтакте">VK</a>
+          <a href="#contacts" aria-label="Telegram">TG</a>
+          <a href="#contacts" aria-label="YouTube">YT</a>
+          <a href="#contacts" aria-label="Rutube">RT</a>
+        </div>
       </div>
 
-      <div class="footer-nav">
-        <h4>Обратная связь</h4>
-        <ul>
-          <li><a href="mailto:info@fitlife.ru">Написать нам</a></li>
-          <li><a href="tel:+74951234567"> +7 (495) 123-45-67</a></li>
-          <li><a href="#prices">Записаться на тренировку</a></li>
-          <li><a href="#subscribe">Подписаться на новости</a></li>
-        </ul>
-      </div>
-
-      <div class="footer-nav">
-        <h4>Навигация</h4>
+      <div class="footer-col">
+        <h3>Разделы</h3>
         <ul>
           <li><a href="#about">Главная</a></li>
           <li><a href="#directions">Направления</a></li>
           <li><a href="#schedule">Расписание</a></li>
           <li><a href="#trainers">Тренеры</a></li>
           <li><a href="#prices">Абонементы</a></li>
-          <li><a href="#reviews">Отзывы</a></li>
-          <li><a href="#contacts">Контакты</a></li>
         </ul>
       </div>
 
-      <div>
-        <h4>Контакты</h4>
-        <address>
-          г. Йошкар-Ола, ул. Спортивная, д. 15<br>
-          Тел.: <a href="tel:+74951234567">+7 (495) 123-45-67</a><br>
-          Email: <a href="mailto:info@fitlife.ru">info@fitlife.ru</a><br>
-          Пн–Пт: 7:00 – 23:00, Сб–Вс: 8:00 – 22:00
-        </address>
+      <div class="footer-col">
+        <h3>О клубе</h3>
+        <ul>
+          <li><a href="#reviews">Новости</a></li>
+          <li><a href="#reviews">Отзывы</a></li>
+          <li><a href="#contacts">Контакты</a></li>
+          <li><a href="#contacts">Вакансии</a></li>
+          <li><a href="#contacts">Частые вопросы</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-sub">
+        <h3>Подпишитесь на новости</h3>
+        <form class="subscribe-form" action="#" method="post">
+          <label for="sub-email" class="visually-hidden">Ваш e-mail</label>
+          <input type="email" id="sub-email" name="email" placeholder="Ваш e-mail" required>
+          <button type="submit">Подписаться</button>
+        </form>
+        <p class="sub-note">Будьте в курсе акций и новых тренировок!</p>
       </div>
     </div>
 
-    <div class="container footer-bottom">
-      <p>© 2026 FIT LIFE. Все права защищены.</p>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <p>&copy; 2026 FIT LIFE. Все права защищены.</p>
+        <div class="footer-links">
+          <a href="#about">Карта сайта</a>
+          <a href="#contacts">Политика конфиденциальности</a>
+          <a href="#contacts">Пользовательское соглашение</a>
+        </div>
+      </div>
     </div>
   </footer>
 
